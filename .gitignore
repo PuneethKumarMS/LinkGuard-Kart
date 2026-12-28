@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+instance/
+.pytest_cache/
+db.sqlite3
+
+# Node / React
+node_modules/
+dist/
+build/
+.env.local
+.env.development.local
+.env.production.local
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
