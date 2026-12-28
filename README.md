@@ -1,4 +1,4 @@
-# Link-Verified E-commerce Platform
+# LinkGuard Kart Platform
 
 An advanced e-commerce link verification web application built for the SIT HACKATHON 2025. This platform ensures user safety by verifying product links from trusted e-commerce platforms before they're shared.
 
@@ -236,7 +236,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 🏆 SIT MANGLORE HACKATHON
 
-This project was developed for the Smart India Hackathon 2024, focusing on making e-commerce safer and more secure for Indian consumers.
+This project was developed during the SRINATHON 2.0 hackathon at Managalore SIT college, focusing on making e-commerce safer and more secure for Indian consumers.
 
 ## 📞 Support
 
