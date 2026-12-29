@@ -12,6 +12,7 @@ db.sqlite3
 backend/
 .env
 
+
 # Node / React
 node_modules/
 dist/
